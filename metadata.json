@@ -1,0 +1,6 @@
+{
+  "name": "PayNow Merchant Intelligence Suite",
+  "description": "Unified workspace for merchants: User Persona Generation, Sentiment Analysis, and Asset Tracking with Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
